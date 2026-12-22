@@ -1,12 +1,22 @@
-<img src="zimaos/icon.png" width="96" alt="">
+<p align="center"><img src="images/logo.svg" width="520" alt="HAVEZiT"></p>
 
-# HAVEZiT
+<p align="center"><b>"Do we have it?"<br>Now there's an answer. HAVEZiT.</b></p>
 
-**Your household inventory, shopping, recipes and meals.**
+You're standing in the shop. Was there still milk? Did someone finish the eggs? Is that tin of beans from 2019 still hiding behind the rice?
 
-HAVEZiT keeps track of what your household has, what it needs and what it will eat, on your own server. Use it in a web browser or with the Android app. There is no cloud account, no subscription and no advertising.
+Every household asks *"do we have it?"* a hundred times a week, usually by shouting down the passage or by buying a third jar of cinnamon. HAVEZiT ends the guessing. It knows what's in the cupboard, what's about to expire, what's on the shopping list, and what's for dinner on Thursday, and everyone at home sees the same answer.
+
+It runs on your own server, in your browser and in the Android app. There's no cloud account, no subscription and no advertising, and your shopping habits stay in your house.
 
 [Install the server](#1-install-the-server) · [Install the Android app](#2-install-the-android-app) · [Using it away from home](#using-it-away-from-home)
+
+<p align="center">
+  <img src="images/home.png" width="200" alt="Home: summary, menu for the week and quick access">
+  <img src="images/shopping.png" width="200" alt="Shopping, still working with no signal">
+  <img src="images/recipe.png" width="200" alt="A recipe that knows the beans are out">
+  <img src="images/meal-planning.png" width="200" alt="The week's meal plan">
+</p>
+<p align="center"><img src="images/tablet.png" width="720" alt="HAVEZiT on a tablet, in the dark theme"></p>
 
 ## What it does
 
@@ -22,14 +32,14 @@ HAVEZiT keeps track of what your household has, what it needs and what it will e
 
 - Several shopping lists, shared by the whole household
 - Suggestions for what is low or has run out, or low stock added by itself
-- Tick items off in the shop, also with no signal: the Android app sends the changes when it can
+- Tick items off in the shop, even in that one aisle with no signal: the Android app sends the changes when it can
 - Put what you bought straight into stock
 
 ### Recipes and meals
 
 - Recipes with photos, or imported from a web link
 - Cooking mode with timers, and stock taken out when you have cooked
-- What you can make with what is in stock
+- "What can I make?" with what is already in the cupboard
 - One shared meal plan by day and week, with the week's ingredients checked against stock
 
 ### Your household
@@ -60,7 +70,7 @@ Open HAVEZiT and create your household and the Owner. Then invite the others und
 
 ## 2. Install the Android app
 
-1. Download the APK from the [latest release](https://github.com/Thursty24/havezit-app/releases/latest) on your phone. It needs Android 8 or later, and works on phones and tablets.
+1. Download the APK from the [latest release](https://github.com/Thursty24/HAVEZiT-App/releases/latest) on your phone. It needs Android 8 or later, and works on phones and tablets.
 2. Open it, and allow your browser to install apps if Android asks.
 3. Enter the address of your server, such as `192.168.1.20:9283` or `https://havezit.example.com`, and sign in.
 

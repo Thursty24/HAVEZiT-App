@@ -32,7 +32,7 @@ x-casaos:
   index: /
   port_map: "9283"
   scheme: http
-  icon: https://raw.githubusercontent.com/Thursty24/havezit-app/main/zimaos/icon.png
+  icon: https://raw.githubusercontent.com/Thursty24/HAVEZiT-App/main/zimaos/icon.png
   title:
     en_US: HAVEZiT
     en_us: HAVEZiT
