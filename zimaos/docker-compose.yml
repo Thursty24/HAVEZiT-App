@@ -1,6 +1,7 @@
 # For ZimaOS and CasaOS: App Store, Install a customized app, Import, and paste this file.
+# Before installing, change /path/to/havezit-data to the folder for HAVEZiT's data,
+# for example /DATA/AppData/havezit (CasaOS) or /ZimaOS-HD/AppData/havezit (ZimaOS).
 # Then open http://<your Zima's address>:9283 and create your household.
-# On CasaOS, change /ZimaOS-HD/AppData/havezit to /DATA/AppData/havezit.
 name: havezit
 services:
   havezit:
@@ -13,7 +14,7 @@ services:
         protocol: tcp
     volumes:
       # Database, pictures and backups, in a normal folder you can see in Files.
-      - /ZimaOS-HD/AppData/havezit:/data
+      - /path/to/havezit-data:/data
     environment:
       # Set to "true" only when HAVEZiT is behind your own reverse proxy (see docs/INSTALL.md).
       HAVEZIT_TRUST_PROXY: "false"

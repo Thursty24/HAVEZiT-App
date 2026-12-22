@@ -56,7 +56,7 @@ The server needs a computer with an Intel or AMD processor and Docker.
 
 1. Open the App Store, choose to install a customized app, then Import.
 2. Paste the contents of [zimaos/docker-compose.yml](zimaos/docker-compose.yml).
-3. On CasaOS, change `/ZimaOS-HD/AppData/havezit` to `/DATA/AppData/havezit`. On ZimaOS you can keep it, or choose another folder for the data.
+3. Change `/path/to/havezit-data` to the folder for HAVEZiT's data, such as `/DATA/AppData/havezit` on CasaOS or `/ZimaOS-HD/AppData/havezit` on ZimaOS. Keep it on a local disk.
 4. Install, and open HAVEZiT from your apps.
 
 ### Docker Compose
