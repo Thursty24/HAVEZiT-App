@@ -1,0 +1,15 @@
+# HAVEZiT for one household. Put this file in a folder on the server and run: docker compose up -d
+# Then open http://<address of the server>:9283 and create your household.
+services:
+  havezit:
+    image: ghcr.io/thursty24/havezit:latest
+    container_name: havezit
+    restart: unless-stopped
+    ports:
+      - "9283:8080"            # change the left number to use another port
+    volumes:
+      # Database, pictures and backups, in a folder next to this file.
+      - ./data:/data
+    environment:
+      # Set to "true" only when HAVEZiT is behind your own reverse proxy.
+      HAVEZIT_TRUST_PROXY: "false"

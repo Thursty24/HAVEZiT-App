@@ -1,0 +1,83 @@
+<img src="zimaos/icon.png" width="96" alt="">
+
+# HAVEZiT
+
+**Your household inventory, shopping, recipes and meals.**
+
+HAVEZiT keeps track of what your household has, what it needs and what it will eat, on your own server. Use it in a web browser or with the Android app. There is no cloud account, no subscription and no advertising.
+
+[Install the server](#1-install-the-server) · [Install the Android app](#2-install-the-android-app) · [Using it away from home](#using-it-away-from-home)
+
+## What it does
+
+### Inventory
+
+- Products with pictures, units and packs, in your own storage places and categories
+- Stock with expiry dates, oldest used first, and warnings for what expires soon or runs low
+- Scan a barcode to find a product, add stock or take it out
+- Barcode labels to print for things that have none
+- Import products from Excel, CSV or text
+
+### Shopping
+
+- Several shopping lists, shared by the whole household
+- Suggestions for what is low or has run out, or low stock added by itself
+- Tick items off in the shop, also with no signal: the Android app sends the changes when it can
+- Put what you bought straight into stock
+
+### Recipes and meals
+
+- Recipes with photos, or imported from a web link
+- Cooking mode with timers, and stock taken out when you have cooked
+- What you can make with what is in stock
+- One shared meal plan by day and week, with the week's ingredients checked against stock
+
+### Your household
+
+- An Owner, Members and Viewers, who join with an invitation code
+- Daily backups, which you can download and restore
+- Light and dark themes, and Home Assistant support
+
+## 1. Install the server
+
+The server needs a computer with an Intel or AMD processor and Docker.
+
+### ZimaOS and CasaOS
+
+1. Open the App Store, choose to install a customized app, then Import.
+2. Paste the contents of [zimaos/docker-compose.yml](zimaos/docker-compose.yml).
+3. If you want the data somewhere else, change `/ZimaOS-HD/AppData/havezit`.
+4. Install, and open HAVEZiT from your apps.
+
+### Docker Compose
+
+1. Put [docker-compose.yml](docker-compose.yml) in a folder on the server.
+2. Run `docker compose up -d` and open `http://<address of the server>:9283`.
+
+### First steps
+
+Open HAVEZiT and create your household and the Owner. Then invite the others under Settings, Members.
+
+## 2. Install the Android app
+
+1. Download the APK from the [latest release](https://github.com/Thursty24/havezit-app/releases/latest) on your phone. It needs Android 8 or later, and works on phones and tablets.
+2. Open it, and allow your browser to install apps if Android asks.
+3. Enter the address of your server, such as `192.168.1.20:9283` or `https://havezit.example.com`, and sign in.
+
+The app is not in the Play Store, so it does not update by itself. Install a new version over the old one. Only download it from this page.
+
+## Using it away from home
+
+HAVEZiT does not provide HTTPS itself. Use a VPN such as Tailscale or WireGuard, or put a reverse proxy, such as Nginx Proxy Manager or Caddy, in front of it, and do not open port 9283 to the internet. Behind your own proxy, set `HAVEZIT_TRUST_PROXY` to `"true"`. Scanning barcodes with the camera in a browser needs HTTPS.
+
+## Forgotten Owner password
+
+Run `docker exec -it havezit havezit reset-owner-password` on the server. Members who forget theirs ask the Owner.
+
+## Update
+
+Make a backup under Settings, Backups. Then have ZimaOS or CasaOS update the app, or run `docker compose pull` and `docker compose up -d`. HAVEZiT also makes a backup itself before it changes its database.
+
+## Licence
+
+Free for personal use. Copyright TAZGER. All rights reserved. See [LICENSE](LICENSE).

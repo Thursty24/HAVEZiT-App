@@ -1,0 +1,50 @@
+# For ZimaOS and CasaOS: App Store, Install a customized app, Import, and paste this file.
+# Then open http://<your Zima's address>:9283 and create your household.
+name: havezit
+services:
+  havezit:
+    image: ghcr.io/thursty24/havezit:latest
+    container_name: havezit
+    restart: unless-stopped
+    ports:
+      - target: 8080
+        published: "9283"     # change this to use another port
+        protocol: tcp
+    volumes:
+      # Database, pictures and backups, in a normal folder you can see in Files.
+      - /ZimaOS-HD/AppData/havezit:/data
+    environment:
+      # Set to "true" only when HAVEZiT is behind your own reverse proxy (see docs/INSTALL.md).
+      HAVEZIT_TRUST_PROXY: "false"
+    x-casaos:
+      ports:
+        - container: "8080"
+          description:
+            en_us: Web app
+      volumes:
+        - container: /data
+          description:
+            en_us: Database, pictures and backups
+
+x-casaos:
+  id: za.co.tazger.havezit
+  main: havezit
+  index: /
+  port_map: "9283"
+  scheme: http
+  icon: https://raw.githubusercontent.com/Thursty24/havezit-app/main/zimaos/icon.png
+  title:
+    en_US: HAVEZiT
+    en_us: HAVEZiT
+  tagline:
+    en_US: Your household inventory, shopping, recipes and meals.
+    en_us: Your household inventory, shopping, recipes and meals.
+  description:
+    en_US: Self-hosted household app for stock, shopping lists, recipes and meal planning. All data stays on your Zima.
+    en_us: Self-hosted household app for stock, shopping lists, recipes and meal planning. All data stays on your Zima.
+  author: TAZGER
+  developer: TAZGER
+  category: Utilities
+  architectures:
+    - amd64
+  version: "1.0.2"
