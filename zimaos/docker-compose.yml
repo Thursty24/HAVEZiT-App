@@ -1,5 +1,6 @@
 # For ZimaOS and CasaOS: App Store, Install a customized app, Import, and paste this file.
 # Then open http://<your Zima's address>:9283 and create your household.
+# On CasaOS, change /ZimaOS-HD/AppData/havezit to /DATA/AppData/havezit.
 name: havezit
 services:
   havezit:
@@ -33,6 +34,10 @@ x-casaos:
   port_map: "9283"
   scheme: http
   icon: https://raw.githubusercontent.com/Thursty24/HAVEZiT-App/main/zimaos/icon.png
+  screenshot_link:
+    - https://raw.githubusercontent.com/Thursty24/HAVEZiT-App/main/images/tablet.png
+    - https://raw.githubusercontent.com/Thursty24/HAVEZiT-App/main/images/home.png
+    - https://raw.githubusercontent.com/Thursty24/HAVEZiT-App/main/images/shopping.png
   title:
     en_US: HAVEZiT
     en_us: HAVEZiT
