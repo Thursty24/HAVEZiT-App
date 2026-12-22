@@ -47,7 +47,7 @@ It runs on your own server, in your browser and in the Android app. There's no c
 
 - An Owner, Members and Viewers, who join with an invitation code
 - Daily backups, which you can download and restore
-- Light and dark themes, and Home Assistant support
+- Light and dark themes, and [Home Assistant support](#3-add-it-to-home-assistant-optional)
 
 ## 1. Install the server
 
@@ -76,6 +76,30 @@ Open HAVEZiT and create your household and the Owner. Then invite the others und
 3. Enter the address of your server, such as `192.168.1.20:9283` or `https://havezit.example.com`, and sign in.
 
 The app is not in the Play Store, so it does not update by itself. Install a new version over the old one. Only download it from this page.
+
+## 3. Add it to Home Assistant (optional)
+
+Show your meal plan and stock in Home Assistant. It only reads from HAVEZiT and talks straight to your own server, with no cloud in between.
+
+1. In Home Assistant, open **HACS**, then the menu (⋮), then **Custom repositories**.
+2. Add `https://github.com/Thursty24/HAVEZiT-HomeAssistant` with the type **Integration**.
+3. Search HACS for **HAVEZiT**, download it, and restart Home Assistant.
+4. In HAVEZiT, the Owner opens **Settings, Home Assistant** and chooses **Create connection key**. Copy the key: it is shown only once.
+5. In Home Assistant, go to **Settings, Devices & services, Add integration**, choose **HAVEZiT**, and enter your server's address, such as `http://192.168.1.20:9283`, and the key.
+
+You get:
+
+| Entity | Shows |
+| --- | --- |
+| `calendar.havezit_meals` | The next 14 days of meals |
+| `sensor.havezit_todays_dinner` | Today's dinner |
+| `sensor.havezit_next_meal` | The next meal still to come |
+| `sensor.havezit_shopping_list_items` | Items still to buy |
+| `sensor.havezit_running_low` | Products running low |
+| `sensor.havezit_out_of_stock` | Products out of stock |
+| `sensor.havezit_expiring_soon` | Products expiring soon |
+
+Home Assistant checks HAVEZiT every 5 minutes. If the key is replaced or disconnected in HAVEZiT, Home Assistant asks for the new one. Without HACS, copy `custom_components/havezit` from that repository into Home Assistant's `config/custom_components/` folder and restart.
 
 ## Using it away from home
 
