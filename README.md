@@ -75,7 +75,7 @@ Open HAVEZiT and create your household and the Owner. Then invite the others und
 2. Open it, and allow your browser to install apps if Android asks.
 3. Enter the address of your server, such as `192.168.1.20:9283` or `https://havezit.example.com`, and sign in.
 
-The app is not in the Play Store, so it does not update by itself. Install a new version over the old one. Only download it from this page.
+From version 1.2.0 the app looks for new versions on this page (it asks GitHub only, and sends nothing about you). When one is out, tap **Update**; Android asks you to confirm the install. You can turn this off under Settings, App updates. Versions before 1.2.0 do not update by themselves: install 1.2.0 over the old one once.
 
 ## 3. Add it to Home Assistant (optional)
 
@@ -110,6 +110,8 @@ HAVEZiT does not provide HTTPS itself. Use a VPN such as Tailscale or WireGuard,
 Run `docker exec -it havezit havezit reset-owner-password` on the server. Members who forget theirs ask the Owner.
 
 ## Update
+
+From version 1.2.0 the Owner sees a notice in HAVEZiT when a new version is out (Settings, Server updates). The server cannot update itself, so follow these steps:
 
 Make a backup under Settings, Backups. Then have ZimaOS or CasaOS update the app, or run `docker compose pull` and `docker compose up -d`. HAVEZiT also makes a backup itself before it changes its database.
 
