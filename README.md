@@ -11,9 +11,9 @@ It runs on your own server, in your browser and in the Android app. There's no c
 [Install the server](#1-install-the-server) · [Install the Android app](#2-install-the-android-app) · [Using it away from home](#using-it-away-from-home)
 
 <p align="center">
-  <img src="images/home.png" width="200" alt="Home: summary, menu for the week and quick access">
-  <img src="images/shopping.png" width="200" alt="Shopping, still working with no signal">
-  <img src="images/recipe.png" width="200" alt="A recipe that knows the beans are out">
+  <img src="images/home.png" width="200" alt="Home in the evening: tonight's dinner, the week and every section">
+  <img src="images/shopping.png" width="200" alt="The shopping list, grouped by category">
+  <img src="images/recipe.png" width="200" alt="A recipe that knows what is in stock">
   <img src="images/meal-planning.png" width="200" alt="The week's meal plan">
 </p>
 <p align="center"><img src="images/tablet.png" width="720" alt="HAVEZiT on a tablet, in the dark theme"></p>
