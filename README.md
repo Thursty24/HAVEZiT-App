@@ -26,6 +26,7 @@ It runs on your own server, in your browser and in the Android app. There's no c
 - Stock with expiry dates, oldest used first, and warnings for what expires soon or runs low
 - Scan a barcode to find a product, add stock or take it out
 - Every product gets its own code, such as HOME-0001, made from your household name, to print on a label
+- Print labels from the Android app, straight to a Bluetooth label printer or through any printer set up on your phone
 - Import products from Excel, CSV or text, and export them again
 - Count what is on the shelves: Home shows how many items you have, not just how many products
 
@@ -76,6 +77,13 @@ Open HAVEZiT and create your household and the Owner. Then invite the others und
 3. Enter the address of your server, such as `192.168.1.20:9283` or `https://havezit.example.com`, and sign in.
 
 From version 1.2.0 the app looks for new versions on this page (it asks GitHub only, and sends nothing about you). When one is out, tap **Update**; Android asks you to confirm the install. You can turn this off under Settings, App updates. Versions before 1.2.0 do not update by themselves: install 1.2.0 over the old one once.
+
+### Print labels
+
+Open a product and tap **Print label**. Its QR code opens the product when you scan it.
+
+- **Bluetooth label printer:** open **Settings, Label printer**, find your printer and follow the calibration. Have the size of your labels and the gap between them ready; it uses about 2 labels. This works with printers that use the TSPL label language. It is tested with the P1 (shown in Bluetooth as `P1_` and some characters); other printers may work.
+- **Any other printer:** choose **Print another way**, which uses your phone's own print screen and can also save a PDF.
 
 ## 3. Add it to Home Assistant (optional)
 
