@@ -25,7 +25,7 @@ It runs on your own server, in your browser and in the Android app. There's no c
 - Products with pictures, units and packs, in your own storage places and categories
 - Stock with expiry dates, oldest used first, and warnings for what expires soon or runs low
 - Scan a barcode to find a product, add stock or take it out
-- Every product gets its own code, such as BLOM-0001, made from your household name, to print on a label
+- Every product gets its own code, such as HOME-0001, made from your household name, to print on a label
 - Import products from Excel, CSV or text, and export them again
 - Count what is on the shelves: Home shows how many items you have, not just how many products
 
