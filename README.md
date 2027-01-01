@@ -85,6 +85,8 @@ Open a product and tap **Print label**. Its QR code opens the product when you s
 - **Bluetooth label printer:** open **Settings, Label printer**, find your printer and follow the calibration. Have the size of your labels and the gap between them ready; it uses about 2 labels. This works with printers that use the TSPL label language. It is tested with the P1 (shown in Bluetooth as `P1_` and some characters); other printers may work.
 - **Any other printer:** choose **Print another way**, which uses your phone's own print screen and can also save a PDF.
 
+After shopping, **Update Inventory** offers to print labels for everything you bought, with the numbers already filled in. You can change or turn this off under **Settings, Label printer**.
+
 ## 3. Add it to Home Assistant (optional)
 
 Show your meal plan and stock in Home Assistant. It only reads from HAVEZiT and talks straight to your own server, with no cloud in between.
